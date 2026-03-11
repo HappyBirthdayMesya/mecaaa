@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Mesya</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: white;
+            --text: black;
+            --button: black;
+            --buttonText: white;
+        }
+
+        .dark {
+            --bg: #0f0f0f;
+            --text: white;
+            --button: white;
+            --buttonText: black;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            transition: 0.4s;
+            overflow: hidden;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 750px;
+        }
+
+        .slide {
+            display: none;
+            animation: fade 0.7s;
+        }
+
+        .active {
+            display: block;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-weight: 400;
+        }
+
+        .photo-grid {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .photo-grid img {
+            width: 180px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .photo-row {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .photo-row img {
+            width: 220px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        input {
+            padding: 10px;
+            width: 80%;
+            margin-top: 15px;
+            border: 2px solid var(--text);
+            border-radius: 10px;
+            background: transparent;
+            color: var(--text);
+        }
+
+        button {
+            padding: 12px 28px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 30px;
+            background: var(--button);
+            color: var(--buttonText);
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        .secret {
+            display: none;
+            margin-top: 20px;
+            font-size: 18px;
+        }
+
+        .toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            font-size: 20px;
+            cursor: pointer;
+            background: none;
+            border: none;
+            color: var(--text);
+        }
+
+        /* LOVE ANIMATION */
+
+        .heart {
+            position: fixed;
+            top: -10px;
+            font-size: 18px;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-10px);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(110vh);
+                opacity: 0;
+            }
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 0
+            }
+
+            to {
+                opacity: 1
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <button class="toggle" onclick="toggleTheme()">🌙</button>
+
+    <div class="container">
+
+        <!-- SLIDE 1 -->
+        <div class="slide active">
+
+            <h1>Happy Birthday</h1>
+            <h2>Mesya Sarah Syakira 🎂</h2>
+
+            <div class="photo-grid">
+                <img src="foto1.jpg">
+                <img src="foto2.jpg">
+                <img src="foto3.jpg">
+            </div>
+
+            <button onclick="next()">Mulai</button>
+
+        </div>
+
+        <!-- SLIDE 2 -->
+        <div class="slide">
+
+            <h2>Hai!! gimana kabar kamu?</h2>
+
+            <input type="text" placeholder="Tulis jawaban kamu">
+
+            <br>
+            <button onclick="next()">Lanjut</button>
+
+        </div>
+
+        <!-- SLIDE 3 -->
+        <div class="slide">
+
+            <h2>Kamu puasanya gmana!!? pasti suka mokel ni!</h2>
+
+            <input type="text" placeholder="Jawaban kamu">
+
+            <br>
+            <button onclick="next()">Lanjut</button>
+
+        </div>
+
+        <!-- SLIDE 4 -->
+        <div class="slide">
+
+            <h2>Terus gmna kuliah kamu?? asik ga tmen-tmen nya?</h2>
+
+            <input type="text" placeholder="Jawaban kamu">
+
+            <br>
+            <button onclick="next()">Lanjut</button>
+
+        </div>
+
+        <!-- SLIDE 5 -->
+        <div class="slide">
+
+            <h2>Pasti banyak cogan dketin ya?? dhlah nt</h2>
+
+            <input type="text" placeholder="Jawaban kamu">
+
+            <br>
+            <button onclick="next()">Lanjut</button>
+
+        </div>
+
+        <!-- SLIDE 6 -->
+        <div class="slide">
+
+            <h2>Oiya intinya jaga kesehatan yaaa cantikkk</h2>
+
+            <input type="text" placeholder="Jawaban kamu">
+
+            <br>
+            <button onclick="next()">Lanjut</button>
+
+        </div>
+
+        <!-- SLIDE 7 UCAPAN -->
+
+        <div class="slide">
+
+            <h1>From Repan for Mesya Sarah Syakira</h1>
+
+            <p>
+
+                Happy Brithday Mecaaaa ❤️🎉
+
+                Semoga di umur kamu yang sekarang, semua hal baik selalu datang ke hidup kamu.
+                Semoga kamu sehat selalu, bahagia selalu, di permudahkan segala urusan nya, di panjangkan umurnya sampai
+                1000 tahun
+                wkwkwk dan semua yang kamu impikan bisa tercapai AMINNNNN🤲🏻,,
+
+                Maaf ya kalau aku selalu buat kamu dimarahin sama mama papa kamu,,aku janji gabakal buat kamu dimarahin
+                lagi sama mama papa kamu
+                lagi karna aku, oiya sekali lagi maapkeun aku cuman bisa buatin ini.
+
+            </p>
+
+            <div class="photo-row">
+                <img src="foto4.jpg">
+                <img src="foto5.jpg">
+            </div>
+
+            <button onclick="next()">Lanjut</button>
+
+        </div>
+
+        <!-- SLIDE 8 -->
+
+        <div class="slide">
+
+            <h1>Secret Message 🔒</h1>
+
+            <button onclick="showSecret()">Buka Pesan</button>
+
+            <div class="secret" id="secret">
+
+                <p>
+
+                    Haii…
+
+                    Aku cuma mau bilang suatu hal. Aku bersyukur banget bisa kenal kamu. Bersyukur juga pernah jadi
+                    seseorang yang kamu sayang dan kamu banggakan. Buat aku, itu suatu hal yang sangat berarti.
+
+                    Kalau Allah kasih aku kesempatan hidup di dunia ini sampai seratus kali pun, rasanya aku akan tetap
+                    memilih kamu untuk jadi yang pertama dan terakhir dalam hidup aku.
+
+                    Jujur, aku kangen banget sama kamu, mecaaa. Kadang aku sampai minta sama Allah supaya kamu hadir di
+                    mimpi aku terus, cuma buat sedikit ngobatin rasa kangen,, wkwk alay tapi gpp ak suka.
+
+                    Aku juga selalu berharap semoga Allah menjawab semua doa doa aku. Semoga suatu hari nanti Allah
+                    meluluhkan hati orang tua kamu, supaya kita bisa komunikasi lagi, bisa ketemu lagi… walau cuma
+                    sebentar.
+
+                    Aku juga selalu doain Mama Papa dan adik adik kamu. Semoga mereka selalu sehat dan bahagia.
+
+                    Sampai pesan ini kamu baca aku ngga tau sekarang kamu masih punya perasaan yang sama atau ngga sama
+                    aku. Tapi yang pasti, aku cuma mau bilang terima kasih… sudah jadi seseorang yang sangat spesial di
+                    hidup aku.
+
+                    Semoga suatu hari nanti kita dipertemukan lagi, atas doa doa yang selama ini kita panjatkan kpd
+                    Allah.
+
+                    Aminnn.
+
+                    I love you forever BABAIII ❤️
+                    Oiya mau pap 🥹
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        let current = 0;
+        let slides = document.querySelectorAll(".slide");
+
+        function next() {
+
+            slides[current].classList.remove("active");
+            current++;
+            slides[current].classList.add("active");
+
+        }
+
+        function showSecret() {
+
+            document.getElementById("secret").style.display = "block";
+
+        }
+
+        /* DARK MODE */
+
+        function toggleTheme() {
+            document.body.classList.toggle("dark")
+        }
+
+        /* LOVE FALLING */
+
+        function createHeart() {
+
+            let heart = document.createElement("div")
+            heart.className = "heart"
+            heart.innerHTML = "❤"
+
+            heart.style.left = Math.random() * 100 + "vw"
+            heart.style.animationDuration = (Math.random() * 3 + 3) + "s"
+
+            document.body.appendChild(heart)
+
+            setTimeout(() => { heart.remove() }, 6000)
+
+        }
+
+        setInterval(createHeart, 300)
+
+    </script>
+
+</body>
+
+</html>
